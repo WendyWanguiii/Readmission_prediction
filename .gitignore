@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+env/
+health-env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (generated after training)
+models/*.pkl
+models/*.joblib
+
+# Data files (if large or private)
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/
